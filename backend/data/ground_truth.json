@@ -1,0 +1,53 @@
+[
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+    "university_name": "Technical University of Munich",
+    "program_name": "M.Sc. Informatics",
+    "fields": {
+      "program_name": "M.Sc. Informatics",
+      "degree_type": "Masters",
+      "ielts_score": 6.5,
+      "toefl_score": 88,
+      "gre_required": false,
+      "minimum_gpa": 3.0,
+      "tuition_fee": 300,
+      "application_fee": 0,
+      "application_deadline": "2025-01-15",
+      "application_open_date": "2024-11-01"
+    }
+  },
+  {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/01411/msc-advanced-computer-science/",
+    "university_name": "University of Manchester",
+    "program_name": "MSc Advanced Computer Science",
+    "fields": {
+      "program_name": "MSc Advanced Computer Science",
+      "degree_type": "Masters",
+      "ielts_score": 7.0,
+      "toefl_score": 100,
+      "gre_required": false,
+      "minimum_gpa": 3.0,
+      "tuition_fee": 34500,
+      "application_fee": 0,
+      "application_deadline": "2025-06-30",
+      "application_open_date": "2024-10-01"
+    }
+  },
+  {
+    "url": "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESABORCSMS/computer-science-ms",
+    "university_name": "Arizona State University",
+    "program_name": "M.S. Computer Science",
+    "fields": {
+      "program_name": "M.S. Computer Science",
+      "degree_type": "Masters",
+      "ielts_score": 6.5,
+      "toefl_score": 80,
+      "gre_required": false,
+      "minimum_gpa": 3.0,
+      "tuition_fee": 33000,
+      "application_fee": 70,
+      "application_deadline": "2025-04-01",
+      "application_open_date": "2024-09-01"
+    }
+  }
+]

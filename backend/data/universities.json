@@ -1,0 +1,117 @@
+[
+  {
+    "name": "IIT Jodhpur",
+    "short_name": "IITJ",
+    "country": "India",
+    "city": "Jodhpur",
+    "website": "https://www.iitj.ac.in",
+    "admission_urls": [
+      "https://www.iitj.ac.in/admission/index.php?id=mtech-admission",
+      "https://www.iitj.ac.in/admission/index.php?id=phd-admission"
+    ]
+  },
+  {
+    "name": "IIT Bombay",
+    "short_name": "IITB",
+    "country": "India",
+    "city": "Mumbai",
+    "website": "https://www.iitb.ac.in",
+    "admission_urls": [
+      "https://www.iitb.ac.in/newacadhome/pgAdmission.jsp",
+      "https://www.iitb.ac.in/newacadhome/phdAdmission.jsp",
+      "https://www.iitb.ac.in/newacadhome/mscAdmission.jsp"
+    ]
+  },
+  {
+    "name": "IIT Madras",
+    "short_name": "IITM",
+    "country": "India",
+    "city": "Chennai",
+    "website": "https://www.iitm.ac.in",
+    "admission_urls": [
+      "https://admission.iitm.ac.in/pg-admissions.php",
+      "https://admission.iitm.ac.in/ms-phd-admissions.php"
+    ]
+  },
+  {
+    "name": "Technical University of Munich",
+    "short_name": "TUM",
+    "country": "Germany",
+    "city": "Munich",
+    "website": "https://www.tum.de",
+    "admission_urls": [
+      "https://www.tum.de/en/studies/application/application-info-portal/masters-programs",
+      "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+      "https://www.tum.de/en/studies/degree-programs/detail/data-engineering-and-analytics-master-of-science-msc"
+    ]
+  },
+  {
+    "name": "RWTH Aachen University",
+    "short_name": "RWTH",
+    "country": "Germany",
+    "city": "Aachen",
+    "website": "https://www.rwth-aachen.de",
+    "admission_urls": [
+      "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewerbung/~bfux/online-bewerbung/",
+      "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/~bllj/computer-science-m-sc/"
+    ]
+  },
+  {
+    "name": "University of Manchester",
+    "short_name": "UoM",
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "website": "https://www.manchester.ac.uk",
+    "admission_urls": [
+      "https://www.manchester.ac.uk/study/masters/courses/list/01411/msc-advanced-computer-science/",
+      "https://www.manchester.ac.uk/study/masters/courses/list/09206/msc-data-science/",
+      "https://www.manchester.ac.uk/study/masters/courses/list/01398/msc-artificial-intelligence/"
+    ]
+  },
+  {
+    "name": "University of Leeds",
+    "short_name": "UoL",
+    "country": "United Kingdom",
+    "city": "Leeds",
+    "website": "https://www.leeds.ac.uk",
+    "admission_urls": [
+      "https://courses.leeds.ac.uk/j702/advanced-computer-science-msc",
+      "https://courses.leeds.ac.uk/j718/artificial-intelligence-msc"
+    ]
+  },
+  {
+    "name": "Arizona State University",
+    "short_name": "ASU",
+    "country": "United States",
+    "city": "Tempe",
+    "website": "https://www.asu.edu",
+    "admission_urls": [
+      "https://admission.asu.edu/graduate",
+      "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESABORCSMS/computer-science-ms",
+      "https://degrees.apps.asu.edu/masters-phd/major/ASU00/ESABORAIMS/artificial-intelligence-ms"
+    ]
+  },
+  {
+    "name": "UT Dallas",
+    "short_name": "UTD",
+    "country": "United States",
+    "city": "Richardson",
+    "website": "https://www.utdallas.edu",
+    "admission_urls": [
+      "https://cs.utdallas.edu/graduate-admissions/",
+      "https://cs.utdallas.edu/ms-cs-program/"
+    ]
+  },
+  {
+    "name": "Northeastern University",
+    "short_name": "NEU",
+    "country": "United States",
+    "city": "Boston",
+    "website": "https://www.northeastern.edu",
+    "admission_urls": [
+      "https://graduate.northeastern.edu/program/master-of-science-in-computer-science-5268/",
+      "https://graduate.northeastern.edu/program/master-of-science-in-data-science-5296/",
+      "https://graduate.northeastern.edu/program/master-of-science-in-artificial-intelligence-14462/"
+    ]
+  }
+]
